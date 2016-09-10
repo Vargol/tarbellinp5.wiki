@@ -1,0 +1,14 @@
+Welcome to the tarbellinp5 wiki!
+
+Due to Flash's unpopularity and Java being nigh on impossible to use in a modern browser,
+it dawned on me one of my favourite webpages [The Gallery of Computation](http://www.complexification.net) by Jared Tarbell
+is likely to become lost to the ever onwards match of technology.
+
+So I've decided to port some of my favourite Applets to p5.js the Javascript spin off
+from Processing which was used for many of Jared's originals. 
+
+So far I've ported versions of Substrate, BubbleChamber and Node.Garden .
+
+I'm also slowly putting together webpages to run them starting with...
+
+http://vargol.github.io/tarbellinp5/bubblechamber.html
