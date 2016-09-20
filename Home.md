@@ -31,4 +31,5 @@ http://vargol.github.io/tarbellinp5/nodegardena.html
 Two versions of Node Garden. The first follows the original blending images to make the specular
 nodes. This is very slow in Firefox on Windows and broken when using I.E. 11.
 The second version just draws the node using three images with an alpha channel, hopefully that'll work better on Firefox and IE.
+
 Click with your mouse button to draw a new garden.
