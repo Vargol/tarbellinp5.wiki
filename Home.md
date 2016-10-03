@@ -36,7 +36,7 @@ Click with your mouse button to draw a new garden.
 
 http://vargol.github.io/tarbellinp5/intersectionm.html
 
-http://vargol.github.io/tarbellinp5/intersectionmoff.html
+http://vargol.github.io/tarbellinp5/intersectiono.html
 
 Two versions of Intersection Momentary. The first is a fairly straight forward port of the original.
 The only issue with it is that on Safari it runs at a few seconds per frame. I've not tried Chrome
