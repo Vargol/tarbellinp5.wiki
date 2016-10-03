@@ -33,3 +33,17 @@ nodes. This is very slow in Firefox on Windows and broken when using I.E. 11.
 The second version just draws the node using three images with an alpha channel, hopefully that'll work better on Firefox and IE.
 
 Click with your mouse button to draw a new garden.
+
+http://vargol.github.io/tarbellinp5/intersectionm.html
+
+http://vargol.github.io/tarbellinp5/intersectionmoff.html
+
+Two versions of Intersection Momentary. The first is a fairly straight forward port of the original.
+The only issue with it is that on Safari it runs at a few seconds per frame. I've not tried Chrome
+to see if it suffers from the same problem, that canvas's getImageData is very slow. Works fine
+in Firefox though.
+
+The second version uses a off screen array to draw too, luckily the original sketch only draws points.
+It runs so much faster that for this version I've used a canvas twice the size and double the number of rings
+and it still draws at a fair rate.
+  
